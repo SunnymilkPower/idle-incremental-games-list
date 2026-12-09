@@ -4,7 +4,7 @@
 
 - ⬇️ 完整数据（17 列）：[idle-incremental-games.csv](../idle-incremental-games.csv) ｜ [API 直链](https://api.gitcode.com/api/v5/repos/sunnymilk/idle-incremental-games-list/raw/idle-incremental-games.csv?ref=main)
 - 🌐 带配色与筛选的在线表格：[在线表格](https://www.kdocs.cn/l/cgvIBcSOV4za)
-- 🖥 可筛选的网页版：[https://idle-incremental-games-list.pages.dev](https://idle-incremental-games-list.pages.dev)
+- 🖥 可筛选的网页版：[https://sunnymilkpower.github.io/idle-incremental-games-list/](https://sunnymilkpower.github.io/idle-incremental-games-list/)
 - 📦 历史快照：[Releases](../../releases)
 
 > 本页每 100 款一页；游戏名可点开 Steam 商店页。完整 17 列（含好评/差评理由、备注等）见 CSV。
